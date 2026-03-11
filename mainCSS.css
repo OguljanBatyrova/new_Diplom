@@ -1,0 +1,539 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: #f5f5f5;
+
+}
+
+.main1 {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1b2554;
+    padding: 20px 40px;
+    max-width: auto;
+    align-items: center;
+
+
+}
+
+.mainMain1 {
+    color: rgb(236, 235, 231);
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.mainMain1 img {
+    width: 120px;
+    height: 100px;
+
+}
+
+.mainMain2 {
+    color: white;
+
+}
+
+.mainMain2 img {
+    width: 19px;
+    height: 19px;
+}
+
+.mainMain2 ul {
+    gap: 30px;
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.mainMain2 a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.mainMain2 ul li:first-child {
+    border: 3px #FF6600 solid;
+    padding: 15px;
+
+
+}
+
+.mainMain2 ul li:nth-child(2) {
+    border: 1px #FF6600 solid;
+    background-color: #FF6600;
+    padding: 15px;
+
+}
+
+.mainMain2 a:hover {
+    color: wheat;
+}
+
+
+/* Все ссылки  */
+.main2 {
+    gap: 45px;
+    margin-top: 50px;
+}
+
+.main2 img {
+    width: 30px;
+    height: 30px;
+
+}
+
+.main2 ul {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+    justify-content: center;
+}
+
+.main2 a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.main2 li {
+    display: flex;
+    align-items: center;
+
+}
+
+.main2 a:hover {
+    color: #FF6600;
+}
+
+
+/* Текст Добро пожаловать  */
+.main3 {
+    margin-top: 50px;
+    text-align: center;
+    background-color: #1b2554;
+    color: white;
+}
+
+.main3 h1 {
+    padding: 60px;
+    margin-bottom: 10px;
+}
+
+.main3 pre {
+    font-size: 20px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-width: 700px;
+    margin: 0 auto min(30px, 5vw);
+    margin-bottom: 50px;
+}
+
+.main3 button {
+    margin-bottom: 150px;
+    color: white;
+}
+
+.btn1,
+.btn2 {
+    padding: 20px;
+    margin: 9px;
+    border: 3px solid #FF6600;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.btn1 {
+    background-color: #FF6600;
+}
+
+.btn2 {
+    background-color: #1b2554;
+}
+
+.btn2:hover {
+    background-color: rgb(79, 33, 91);
+}
+
+
+/* Первые шаги в университете */
+.main4 {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.main4 h1 {
+
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+hr {
+    border: 2px solid #FF6600;
+    width: 80px;
+    margin: 0 auto 40px;
+}
+
+.container1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 20px;
+}
+
+.container1 a {
+    text-decoration: none;
+}
+
+
+.container1 .text1 {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 25px 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(255, 102, 0, 0.1);
+
+}
+
+.container1 .text1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(27, 37, 84, 0.15);
+    border-color: #FF6600;
+}
+
+.text1 img {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 25px;
+}
+
+.text1 h2 {
+    color: #11196f;
+    font-size: 18px;
+    min-height: 90px;
+    line-height: 1.4;
+}
+
+.text1:hover h2 {
+    color: #FF6600;
+}
+
+.text1 p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.5;
+    color: black;
+
+
+}
+
+
+/* Последние новости */
+.main5 {
+    margin-top: 60px;
+}
+
+.main5 h1 {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.container2 {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container2 .mainText1 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 102, 0, 0.1);
+}
+
+.container2 .mainText1:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(27, 37, 84, 0.15);
+    border-color: #FF6600;
+}
+
+.container2 .text2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.container2 .text2 a {
+    text-decoration: none;
+}
+
+.container2 .text2 h2 {
+    color: #11196f;
+    font-size: 24px;
+
+}
+
+.container2 .text2:hover h2 {
+    color: #FF6600;
+}
+
+.container2 .text2 img {
+    width: 200px;
+    height: 150px;
+    transition: transform 0.3s ease;
+}
+
+.container2 .mainText1:hover .text2 img {
+    transform: scale(1.05);
+}
+
+.container2 .mainText1 p {
+    color: black;
+    font-size: 20px;
+    line-height: 1.6;
+    border-top: 3px solid #eee;
+}
+
+/* Полезные информации */
+
+.main6 {
+    margin-top: 60px;
+}
+
+.main6 h1 {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.text3 img {
+    width: 220px;
+    height: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+.container3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 20px;
+}
+
+.container3 .mainText2 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 102, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.container3 .text3 a {
+    text-decoration: none;
+}
+
+.container3 .mainText2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(27, 37, 84, 0.15);
+    border-color: #FF6600;
+}
+
+.container3 .text3 h2 {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.container3 p {
+    color: black;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.mainText2 button {
+    width: 200px;
+    padding: 12px 55px;
+    border: 1px solid #FF6600;
+    background: #FF6600;
+    color: white;
+    font-size: 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: auto;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Статистика иностранных студентов */
+.statistics h1 {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.statistics p {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+
+}
+
+.statisticNumber1,
+.statisticNumber2,
+.statisticNumber3,
+.statisticNumber4 {
+    color: white;
+    font-size: 50px;
+    width: 150px;
+    height: 150px;
+    border-radius: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.statisticNumber1 {
+    background-color: red;
+}
+
+.statisticNumber2 {
+    background-color: green;
+}
+
+.statisticNumber3 {
+    background-color: rgb(0, 0, 128);
+}
+
+.statisticNumber4 {
+    background-color: rgb(0, 128, 113);
+}
+
+.statistic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.statisticClass1,
+.statisticClass2,
+.statisticClass3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* Свяжитесь с нами */
+.question {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+       margin-top: 60px;
+}
+
+.UniversityInformation,
+.FormInformation p {
+    margin: 30px;
+}
+
+.contactInformation,
+.AddresTelephoneEmail {
+    padding: 10px;
+    color: #100d9b;
+}
+
+.UniversityInformation,
+p {
+    color: #000000;
+}
+
+.InformationAndForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.FormInformation button {
+    color: #ffffff;
+    background-color: #FF6600;
+    border: 1px solid #FF6600;
+    padding: 9px;
+}
+
+.FormInformation,
+.InformationAndForm {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    box-shadow: 0 5px 35px rgba(175, 126, 194, 0.3);
+}
+
+.form-button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Нижняя часть */
+.theLowerPart {
+    background-color: #1b2554;
+    padding: 60px 20px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.theLowerPart h2 {
+    color: #ffffff;
+    font-size: 14px;
+    margin: 0 0 20px 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid orangered;
+}
+
+.theLowerPart ul li {
+    padding: 6px 0;
+    margin: 6px 0;
+    list-style: none;
+}
+
+.theLowerPart ul li a {
+    color: #e3e0df;
+    font-size: 14px;
+    padding: 3px 0;
+    text-decoration: none;
+
+}
+
+.theLowerPart ul li a:hover {
+    padding-left: 12px;
+}
