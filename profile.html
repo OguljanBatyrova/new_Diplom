@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="profile.css">
+    <title>Личный кабинет для студентов</title>
+</head>
+
+<body>
+    <form id="mainStudentForm" action="#" method="post" enctype="multipart/form-data">
+        <div class="allInformation">
+            <div class="soft-sidebar">
+                <div class="photo_students">
+                    <label for="imageUpload">Загрузить фото</label>
+                    <input id="imageUpload" type="file" name="profile_photo" accept="image/*">
+                </div>
+                <div class="links_students">
+                    <a href="#" class="active"><img src="statistics/profiles.png" alt="profile"> Профиль</a>
+                    <a href="#"><img src="statistics/отправленные_запросы.png" alt="sent"> Отправленные запросы</a>
+                    <a href="#"><img src="statistics/входящие_соощения.png" alt="inbox"> Полученные сообщения</a>
+                    <a href="accountStudent.html" class="exit"><img src="statistics/выйти.png" alt="logout"> Выйти</a>
+                </div>
+            </div>
+
+            <div class="main_Informations">
+                <div class="header">
+                    <h1>Личный кабинет</h1>
+                    <p>Управляйте своими данными</p>
+                </div>
+
+                <div class="input_card">
+                    <h2><img src="statistics/profiles.png" alt="user"> Информация о студенте</h2>
+                    <div class="soft-grid">
+                        <div class="input_field"><label>Фамилия</label><input type="text" name="lastname"
+                                placeholder="Фамилия"></div>
+                        <div class="input_field"><label>Имя</label><input type="text" name="firstname"
+                                placeholder="Имя">
+                        </div>
+                        <div class="input_field"><label>Отчество</label><input type="text" name="patronymic"
+                                placeholder="Отчество"></div>
+                        <div class="input_field"><label>Дата рождения</label><input type="date" name="birthdate"></div>
+                        <div class="input_field"><label>Телефон</label><input type="tel" name="phone"
+                                placeholder="+7 (999) 123-45-67"></div>
+                        <div class="input_field"><label>Email</label><input type="email" name="email"
+                                placeholder="vstu.ru"></div>
+                    </div>
+                </div>
+
+                <div class="input_card">
+                    <h2><img src="statistics/паспорт.png" alt="passport"> Паспортные данные</h2>
+                    <div class="soft-grid">
+                        <div class="input_field"><label>Серия и номер</label><input type="text" name="passport_serial"
+                                placeholder="4510123456"></div>
+                        <div class="input_field"><label>Дата выдачи</label><input type="date"
+                                name="passport_issue_date"></div>
+                        <div class="input_field"><label>Окончание паспорта</label><input type="date"
+                                name="passport_expiry"></div>
+                        <div class="input_field"><label>Окончание визы</label><input type="date" name="visa_expiry">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input_card">
+                    <h2><img src="statistics/студент_иконка.png" alt="study"> Учебная информация</h2>
+                    <div class="soft-grid">
+                        <div class="input_field"><label>Группа</label><input type="text" name="group_name"
+                                placeholder="ЭП-461"></div>
+                        <div class="input_field"><label>Студенческий билет</label><input type="text" name="student_id"
+                                placeholder="290758643"></div>
+                        <div class="input_field fullwidth">
+                            <label>Факультет</label>
+                            <select name="faculty">
+                                <option value="" disabled>Выберите факультет</option>
+                                <option value="electronics" selected>Факультет электроники и вычислительной техники
+                                </option>
+                                <option value="economics">Факультет экономики и управления</option>
+                                <option value="auto_transport">Факультет автомобильного транспорта</option>
+                                <option value="construction_materials">Факультет технологии конструкционных материалов
+                                </option>
+                                <option value="chemical_tech">Химико-технологический факультет</option>
+                                <option value="food_production">Факультет технологии пищевых производств</option>
+                                <option value="engineering_cadres">Факультет подготовки инженерных кадров</option>
+                                <option value="automated_systems">Факультет автоматизированных систем, транспорта и
+                                    вооружений</option>
+                                <option value="architecture">Факультет архитектуры и градостроительного развития
+                                </option>
+                                <option value="construction">Факультет строительства и жилищно-коммунального хозяйства
+                                </option>
+                                <option value="transport_systems">Факультет транспортных, инженерных систем и
+                                    техносферной безопасности</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="soft-actions">
+                    <button type="reset" class="btn-soft secondary">Отмена</button>
+                    <button type="submit" class="btn-soft primary">Сохранить</button>
+                </div>
+            </div>
+        </div>
+    </form>
+
+
+</body>
+
+</html>

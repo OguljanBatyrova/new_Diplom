@@ -1,0 +1,1048 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+/* ========== ГЛАВНЫЙ БЛОК ========== */
+.main1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url(statistics/photo.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 25px 50px 50px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.mainTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.mainMain1 {
+    color: white;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.mainMain1 img {
+    width: 90px;
+    height: 75px;
+}
+
+.mainMain1 pre {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Навигационные ссылки */
+.main2 ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main2 li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.main2 li:hover {
+    background: #FF6600;
+}
+
+.main2 img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1);
+}
+
+.main2 a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* Кнопка профиля */
+.mainMain2 ul {
+    display: flex;
+    list-style: none;
+}
+
+.mainMain2 a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.mainMain2 ul li {
+    border: 2px solid #FF6600;
+    padding: 10px 25px;
+    border-radius: 40px;
+    background: rgba(255, 102, 0, 0.15);
+    backdrop-filter: blur(5px);
+}
+
+.mainMain2 ul li:hover {
+    background: #FF6600;
+
+}
+
+/* Бургер-меню - справа */
+.burger-menu {
+    display: none;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.burger-icon {
+    width: 30px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.burger-icon span {
+    width: 100%;
+    height: 3px;
+    background: white;
+}
+
+/* Мобильное меню */
+.mobile-nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: linear-gradient(180deg, #0d0b2b, #1a1a3e);
+    z-index: 200;
+    padding: 25px 20px;
+}
+
+.mobile-nav.open {
+    right: 0;
+}
+
+.mobile-nav-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+}
+
+.close-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: white;
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.close-btn:hover {
+    background: #FF6600;
+}
+
+.mobile-nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mobile-nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.mobile-nav-links a:hover {
+    background: #FF6600;
+}
+
+.mobile-profile {
+    margin-top: 20px;
+    border: 1px solid #FF6600;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ========== ТЕКСТ ПРИВЕТСТВИЯ ========== */
+.main3 {
+    text-align: center;
+    color: white;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.main3 h1 {
+    font-size: 56px;
+    margin-bottom: 55px;
+    background-size: 300% auto;
+    letter-spacing: -0.5px;
+}
+
+.main3 pre {
+    font-size: 20px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    font-weight: 400;
+}
+
+.btn1,
+.btn2 {
+    padding: 15px 38px;
+    margin: 10px 12px;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 50px;
+    cursor: pointer;
+    letter-spacing: 0.8px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.btn1 {
+    background: linear-gradient(135deg, #FF6600, #FF4400);
+    border: none;
+}
+
+.btn1:hover {
+    box-shadow: 0 0 25px rgba(255, 102, 0, 0.8), 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.btn2 {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+    position: relative;
+}
+
+.btn2:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Первые шаги в университете*/
+.main4 {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.main4 h1 {
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+hr {
+    border: 2px solid #FF6600;
+    width: 80px;
+    margin: 0 auto 40px;
+}
+
+.container1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 20px;
+}
+
+.container1 a {
+    text-decoration: none;
+}
+
+.container1 .text1 {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 25px 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(255, 102, 0, 0.1);
+}
+
+.container1 .text1:hover {
+    box-shadow: 0 20px 40px rgba(27, 37, 84, 0.15);
+    border-color: #FF6600;
+}
+
+.text1 img {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 25px;
+}
+
+.text1 h2 {
+    color: #11196f;
+    font-size: 18px;
+    min-height: 90px;
+    line-height: 1.4;
+}
+
+.text1:hover h2 {
+    color: #FF6600;
+}
+
+.text1 p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.5;
+    color: black;
+}
+
+/* Последние новости*/
+.main5 {
+    margin-top: 60px;
+}
+
+.main5 h1 {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.container2 {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.container2 .mainText1 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 102, 0, 0.1);
+}
+
+.container2 .mainText1:hover {
+    border-color: #FF6600;
+}
+
+.container2 .text2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container2 .text2 a {
+    text-decoration: none;
+}
+
+.container2 .text2 h2 {
+    color: #11196f;
+    font-size: 24px;
+}
+
+.container2 .text2:hover h2 {
+    color: #FF6600;
+}
+
+.container2 .text2 img {
+    width: 300px;
+    height: 150px;
+}
+
+.container2 .mainText1 p {
+    color: black;
+    font-size: 17px;
+    line-height: 1.1;
+}
+
+/* Полезные информации */
+.main6 {
+    margin-top: 60px;
+}
+
+.main6 h1 {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.text3 img {
+    width: 220px;
+    height: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+.container3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 20px;
+}
+
+.container3 .mainText2 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 102, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.container3 .text3 a {
+    text-decoration: none;
+}
+
+.container3 .mainText2:hover {
+    box-shadow: 0 20px 40px rgba(27, 37, 84, 0.15);
+    border-color: #FF6600;
+}
+
+.container3 .text3 h2 {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.container3 p {
+    color: black;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.mainText2 button {
+    width: 200px;
+    padding: 12px 55px;
+    border: 1px solid #FF6600;
+    background: #FF6600;
+    color: white;
+    font-size: 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: auto;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-weight: bold;
+}
+
+/*Статистика иностранных студентов */
+.main7 {
+    margin-top: 60px;
+}
+
+.statistics h1 {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.statistics p {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+}
+
+.statisticNumber1,
+.statisticNumber2,
+.statisticNumber3 {
+    color: white;
+    font-size: 50px;
+    width: 150px;
+    height: 150px;
+    border-radius: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.statisticNumber1 {
+    background-color: red;
+}
+
+.statisticNumber2 {
+    background-color: green;
+}
+
+.statisticNumber3 {
+    background-color: rgb(0, 0, 128);
+}
+
+.statistic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.statisticClass1,
+.statisticClass2,
+.statisticClass3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Свяжитесь с нами */
+.question {
+    text-align: center;
+    color: #11196f;
+    margin-bottom: 19px;
+    margin-top: 60px;
+}
+
+.InformationAndForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== ВСЯ ЛЕВАЯ ЧАСТЬ - ГОЛУБАЯ ===== */
+.UniversityInformation {
+     background-color: #1b2554;
+    padding: 40px 30px;
+}
+
+.contactInformation {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: white;
+    font-weight: bold;
+}
+
+.AddresTelephoneEmail {
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 8px;
+    color: white;
+    font-weight: 600;
+}
+
+.UniversityInformation p {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* ===== ПРАВАЯ ЧАСТЬ - БЕЛАЯ ===== */
+.FormInformation {
+    background: white;
+    padding: 40px 30px;
+}
+
+.FormInformation p {
+    margin: 0 0 20px 0;
+}
+
+.FormInformation label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.FormInformation input,
+.FormInformation select,
+.FormInformation textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: white;
+}
+
+.FormInformation input:focus,
+.FormInformation select:focus,
+.FormInformation textarea:focus {
+    outline: none;
+    border-color: #FF6600;
+}
+
+.FormInformation textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.FormInformation button {
+    color: white;
+    background-color: #FF6600;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.FormInformation button:hover {
+    background-color: #ff4400;
+}
+
+.form-button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Карта университета */
+.fullscreen-map {
+    width: 100%;
+    padding-bottom: 30px;
+}
+
+.map-title {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+}
+
+.map-title h2 {
+    color: #11196f;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.map-title hr {
+    border: 2px solid #FF6600;
+    width: 80px;
+    margin: 0 auto;
+}
+
+.map-container {
+    width: 100%;
+    height: 80vh;
+}
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ========== ПОДВАЛ ========== */
+.theLowerPart {
+    background-color: #1b2554;
+    padding: 60px 20px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.theLowerPart h2 {
+    color: #ffffff;
+    font-size: 14px;
+    margin: 0 0 20px 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid orangered;
+}
+
+.theLowerPart ul li {
+    padding: 6px 0;
+    margin: 6px 0;
+    list-style: none;
+}
+
+.theLowerPart ul li a {
+    color: #e3e0df;
+    font-size: 14px;
+    padding: 3px 0;
+    text-decoration: none;
+}
+
+.theLowerPart ul li a:hover {
+    padding-left: 12px;
+}
+
+
+/* ========== АДАПТИВНОСТЬ ========== */
+@media (max-width: 992px) {
+    .main1 {
+        padding: 20px 30px;
+    }
+
+    .main2 li {
+        padding: 8px 15px;
+    }
+
+    .main2 a {
+        font-size: 12px;
+    }
+
+    .main2 img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .main3 h1 {
+        font-size: 42px;
+    }
+
+    .main3 pre {
+        font-size: 16px;
+    }
+
+    .container1,
+    .container3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .InformationAndForm {
+        grid-template-columns: 1fr;
+        margin: 30px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main1 {
+        padding: 20px 25px;
+    }
+
+    .main2 {
+        display: none;
+    }
+
+    .mainMain2 {
+        display: none;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+
+    .mainMain1 img {
+        width: 60px;
+        height: 50px;
+    }
+
+    .mainMain1 pre {
+        font-size: 11px;
+    }
+
+    .main3 h1 {
+        font-size: 32px;
+    }
+
+    .main3 pre {
+        font-size: 15px;
+        padding-left: 18px;
+    }
+
+    .btn1,
+    .btn2 {
+        padding: 12px 28px;
+        font-size: 14px;
+        margin: 8px 10px;
+    }
+
+    .container1,
+    .container3 {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .container2 .text2 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container2 .text2 h2 {
+        font-size: 20px;
+    }
+
+    .statistic {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .theLowerPart {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .theLowerPart h2 {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .main1 {
+        padding: 15px 20px;
+    }
+
+    .mainMain1 img {
+        width: 50px;
+        height: 42px;
+    }
+
+    .mainMain1 pre {
+        font-size: 10px;
+    }
+
+    .main3 h1 {
+        font-size: 26px;
+    }
+
+    .main3 pre {
+        font-size: 13px;
+        padding-left: 15px;
+        border-left-width: 2px;
+    }
+
+    .btn1,
+    .btn2 {
+        display: inline-block;
+        width: auto;
+        min-width: 170px;
+        margin: 6px;
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .mobile-nav {
+        width: 260px;
+    }
+
+    .UniversityInformation,
+    .FormInformation {
+        padding: 25px;
+    }
+
+    .contactInformation {
+        font-size: 22px;
+    }
+}
+
+/* Дополнительные стили */
+.buildings-section {
+    padding: 80px 20px;
+    background-color: #f8fafc;
+    position: relative;
+    overflow: hidden;
+}
+
+.buildings-container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.buildings-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+}
+
+.accent-text {
+    background: linear-gradient(135deg, #FF6600, #FFAA33);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    position: relative;
+}
+
+.title-underline {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #FF6600, transparent);
+    margin: 0 auto 20px;
+    border-radius: 2px;
+}
+
+.buildings-subtitle {
+    color: #64748b;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.buildings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.building-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+    transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    position: relative;
+}
+
+.building-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.2);
+}
+
+.card-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.building-card:hover .card-image img {
+    transform: scale(1.05);
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding: 20px;
+}
+
+.card-number {
+    font-size: 3rem;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    line-height: 1;
+}
+
+.card-content {
+    padding: 24px;
+}
+
+.building-name {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+    transition: color 0.2s ease;
+}
+
+.building-card:hover .building-name {
+    color: #FF6600;
+}
+
+.building-desc {
+    color: #475569;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 16px;
+}
+
+.location-tag {
+    font-size: 0.8rem;
+    color: #64748b;
+    background: #f1f5f9;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.detail-link {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #FF6600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.detail-link:hover {
+    transform: translateX(4px);
+    color: #ff4400;
+}
+
+@media (max-width: 992px) {
+    .buildings-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .buildings-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .buildings-section {
+        padding: 50px 16px;
+    }
+
+    .buildings-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .buildings-title {
+        font-size: 1.75rem;
+    }
+
+    .card-image {
+        height: 200px;
+    }
+}

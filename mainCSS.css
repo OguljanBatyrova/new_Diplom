@@ -537,3 +537,1444 @@ p {
 .theLowerPart ul li a:hover {
     padding-left: 12px;
 }
+
+/* ========== АДАПТИВНОСТЬ ========== */
+
+/* Для планшетов (до 992px) */
+@media (max-width: 992px) {
+    .main1 {
+        padding: 20px;
+    }
+    
+    .mainMain1 {
+        gap: 20px;
+    }
+    
+    .mainMain1 pre {
+        font-size: 14px;
+    }
+    
+    .main2 ul {
+        gap: 30px;
+        padding: 0 15px;
+    }
+    
+    .main2 img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .main2 a {
+        font-size: 14px;
+    }
+    
+    .main3 {
+        padding-bottom: 20px;
+    }
+    
+    .main3 h1 {
+        padding: 50px 20px 10px;
+    }
+    
+    .main3 pre {
+        font-size: 18px;
+        padding: 0 20px;
+    }
+    
+    .main3 button {
+        margin-bottom: 60px;
+    }
+    
+    .container1,
+    .container3 {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 20px;
+    }
+    
+    .container2 {
+        padding: 0 20px;
+    }
+    
+    .container2 .text2 {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .container2 .text2 img {
+        margin-top: 15px;
+    }
+    
+    .container2 .mainText1 p {
+        padding: 15px 10px 5px;
+    }
+    
+    .statistic {
+        padding: 0 20px;
+    }
+    
+    .InformationAndForm {
+        grid-template-columns: 1fr;
+        margin: 30px 20px;
+    }
+    
+    .UniversityInformation {
+        padding: 20px;
+    }
+    
+    .FormInformation {
+        padding: 20px;
+    }
+    
+    .theLowerPart {
+        padding: 40px 20px;
+    }
+}
+
+/* ========== АДАПТИВНОСТЬ ========== */
+
+/* Планшеты и небольшие ноутбуки (992px - 768px) */
+@media (max-width: 992px) {
+    .main1 {
+        padding: 20px;
+    }
+    
+    .mainMain1 {
+        gap: 20px;
+    }
+    
+    .mainMain1 pre {
+        font-size: 14px;
+    }
+    
+    .main2 ul {
+        gap: 20px;
+        padding: 0 15px;
+    }
+    
+    .main2 li {
+        padding: 10px 18px;
+    }
+    
+    .main2 img {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .main2 a {
+        font-size: 14px;
+    }
+    
+    .main3 h1 {
+        padding: 50px 20px 10px;
+    }
+    
+    .main3 pre {
+        font-size: 18px;
+        padding: 0 20px;
+    }
+    
+    .main3 button {
+        margin-bottom: 60px;
+    }
+    
+    .container1,
+    .container3 {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 20px;
+    }
+    
+    .container2 {
+        padding: 0 20px;
+    }
+    
+    .InformationAndForm {
+        grid-template-columns: 1fr;
+        margin: 30px 20px;
+    }
+    
+    .UniversityInformation {
+        padding: 20px;
+    }
+    
+    .FormInformation {
+        padding: 20px;
+    }
+    
+    .theLowerPart {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+}
+
+/* Планшеты (900px - 768px) альбомная ориентация */
+@media (max-width: 900px) and (orientation: landscape) {
+    .main2 ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .main2 li {
+        width: auto;
+        min-width: 160px;
+    }
+    
+    .container1,
+    .container3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Маленькие планшеты и большие телефоны (768px - 640px) */
+@media (max-width: 768px) {
+    .main1 {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .mainMain1 {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .mainMain1 pre {
+        padding: 0 15px;
+    }
+    
+    .mainMain2 ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 0 10px;
+    }
+    
+    .mainMain2 ul li {
+        margin: 3px;
+    }
+    
+    .mainMain2 ul li:first-child,
+    .mainMain2 ul li:nth-child(2) {
+        padding: 12px 20px;
+    }
+    
+    /* Ссылки в две колонки */
+    .main2 ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 0 20px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .main2 li {
+        width: 100%;
+        padding: 12px 10px;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .main2 img {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .main2 a {
+        font-size: 14px;
+        white-space: normal;
+        word-break: keep-all;
+    }
+    
+    .main3 {
+        padding-bottom: 20px;
+    }
+    
+    .main3 h1 {
+        font-size: 28px;
+        padding: 40px 20px 10px;
+    }
+    
+    .main3 pre {
+        font-size: 16px;
+        padding: 0 20px;
+        margin-bottom: 25px;
+    }
+    
+    .btn1, .btn2 {
+        padding: 14px 20px;
+        margin: 5px 8px 20px;
+        font-size: 15px;
+    }
+    
+    .container1,
+    .container3 {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto 40px;
+        padding: 15px;
+        gap: 20px;
+    }
+    
+    .container2 {
+        padding: 0 15px;
+    }
+    
+    .mainText1 {
+        padding: 20px 15px;
+    }
+    
+    .container2 .text2 {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .container2 .text2 img {
+        width: 100%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+    
+    .container2 .mainText1 p {
+        font-size: 17px;
+        padding: 15px 10px 5px;
+    }
+    
+    .statistic {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        gap: 20px;
+    }
+    
+    .statisticClass1,
+    .statisticClass2,
+    .statisticClass3 {
+        padding: 25px 15px;
+    }
+    
+    .question {
+        padding: 0 20px;
+        margin: 40px 0 15px;
+    }
+    
+    .InformationAndForm {
+        margin: 20px;
+        padding: 15px;
+    }
+    
+    .UniversityInformation {
+        padding: 15px;
+    }
+    
+    .FormInformation {
+        padding: 15px;
+    }
+    
+    .theLowerPart {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 35px;
+    }
+    
+    .theLowerPart h2 {
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+    }
+    
+    .theLowerPart ul li {
+        margin: 8px 0;
+    }
+}
+
+/* Средние телефоны (640px - 540px) */
+@media (max-width: 640px) {
+    .main2 ul {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+        gap: 12px;
+    }
+    
+    .main2 li {
+        padding: 12px 15px;
+        width: 100%;
+    }
+    
+    .main2 img {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .main2 a {
+        font-size: 14px;
+    }
+    
+    .main3 h1 {
+        font-size: 26px;
+        padding: 35px 15px 10px;
+    }
+    
+    .main3 pre {
+        font-size: 15px;
+        padding: 0 15px;
+    }
+    
+    .btn1, .btn2 {
+        padding: 12px 18px;
+        font-size: 14px;
+        margin: 5px 5px 15px;
+    }
+    
+    .container1,
+    .container3 {
+        padding: 10px;
+    }
+    
+    .text1 {
+        padding: 20px 15px 25px;
+    }
+    
+    .text1 h2 {
+        font-size: 17px;
+    }
+    
+    .mainText2 button {
+        width: 160px;
+        padding: 10px 0;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 130px;
+        height: 130px;
+        font-size: 42px;
+    }
+}
+/* Маленькие телефоны (540px - 480px) */
+@media (max-width: 540px) {
+    /* Ссылки в две колонки */
+    .main2 ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 15px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .main2 li {
+        width: 100%;
+        padding: 12px 8px;
+        justify-content: center;
+        text-align: center;
+        margin: 0;
+    }
+    
+    .main2 img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .main2 a {
+        font-size: 13px;
+        white-space: normal;
+        word-break: keep-all;
+    }
+    
+    .main3 h1 {
+        font-size: 24px;
+        padding: 30px 12px 8px;
+    }
+    
+    .main3 pre {
+        font-size: 14px;
+        padding: 0 12px;
+        margin-bottom: 20px;
+    }
+    
+    .btn1, .btn2 {
+        padding: 12px 15px;
+        font-size: 14px;
+        margin: 4px 4px 12px;
+    }
+    
+    .text1 h2 {
+        font-size: 16px;
+        min-height: auto;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 120px;
+        height: 120px;
+        font-size: 38px;
+    }
+    
+    .setion1_h1,
+    .setion2_h1,
+    .setion3_h1 {
+        font-size: 18px;
+    }
+}
+
+/* Очень маленькие телефоны (480px - 400px) */
+@media (max-width: 480px) {
+    .main1 {
+        padding: 15px;
+    }
+    
+    .mainMain1 img {
+        width: 100px;
+        height: 80px;
+    }
+    
+    .mainMain1 pre {
+        font-size: 13px;
+        padding: 0 5px;
+    }
+    
+    .mainMain2 ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+    
+    .mainMain2 ul li {
+        width: 100%;
+        margin: 2px 0;
+    }
+    
+    .mainMain2 ul li:first-child,
+    .mainMain2 ul li:nth-child(2) {
+        padding: 10px;
+    }
+    
+    /* На 480px ссылки в одну колонку */
+    .main2 ul {
+        grid-template-columns: 1fr;
+        max-width: 280px;
+        gap: 8px;
+    }
+    
+    .main2 li {
+        padding: 10px 12px;
+    }
+    
+    .main2 img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .main2 a {
+        font-size: 13px;
+    }
+    
+    /* Hover эффекты отключаем на очень маленьких экранах */
+    .main2 li:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.2);
+        background: white;
+    }
+    
+    .main2 li:hover img {
+        transform: none;
+    }
+    
+    .main2 li:hover a {
+        color: #1b2554;
+    }
+    
+    .main3 {
+        padding-bottom: 15px;
+    }
+    
+    .main3 h1 {
+        font-size: 22px;
+        padding: 25px 10px 8px;
+    }
+    
+    .main3 pre {
+        font-size: 13px;
+        padding: 0 10px;
+        margin-bottom: 15px;
+    }
+    
+    .btn1, .btn2 {
+        display: block;
+        width: 90%;
+        margin: 6px auto 10px;
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .btn1:hover,
+    .btn2:hover {
+        transform: none;
+    }
+    
+    .main3 button {
+        margin-bottom: 25px;
+    }
+    
+    /* Отключаем hover на карточках для маленьких экранов */
+    .container1 .text1:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.1);
+    }
+    
+    .container1 .text1:hover h2 {
+        color: #11196f;
+    }
+    
+    .container2 .mainText1:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.1);
+    }
+    
+    .container2 .mainText1:hover .text2 h2 {
+        color: #11196f;
+    }
+    
+    .container2 .mainText1:hover .text2 img {
+        transform: none;
+    }
+    
+    .container3 .mainText2:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.1);
+    }
+    
+    .container3 .mainText2:hover .text3 h2 {
+        color: #11196f;
+    }
+    
+    .mainText2 button:hover {
+        transform: none;
+        background: #FF6600;
+    }
+    
+    .container1,
+    .container3 {
+        padding: 8px;
+        gap: 15px;
+    }
+    
+    .text1 {
+        padding: 18px 12px 22px;
+    }
+    
+    .text1 img {
+        margin-bottom: 12px;
+    }
+    
+    .text1 h2 {
+        font-size: 15px;
+        padding: 0 5px;
+    }
+    
+    .text1 p {
+        font-size: 14px;
+    }
+    
+    .container2 .text2 h2 {
+        font-size: 20px;
+    }
+    
+    .container2 .text2 img {
+        max-width: 220px;
+    }
+    
+    .container2 .mainText1 p {
+        font-size: 15px;
+    }
+    
+    .mainText2 {
+        padding: 18px 12px 22px;
+    }
+    
+    .text3 img {
+        max-width: 180px;
+        height: 100px;
+    }
+    
+    .text3 h2 {
+        font-size: 16px;
+        margin: 12px 0;
+    }
+    
+    .mainText2 p {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+    
+    .mainText2 button {
+        width: 140px;
+        padding: 8px 0;
+        font-size: 12px;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 100px;
+        height: 100px;
+        font-size: 32px;
+    }
+    
+    .setion1_h1,
+    .setion2_h1,
+    .setion3_h1 {
+        font-size: 17px;
+    }
+    
+    .statisticClass1 p,
+    .statisticClass2 p,
+    .statisticClass3 p {
+        font-size: 14px;
+    }
+    
+    .InformationAndForm {
+        margin: 12px;
+        padding: 10px;
+    }
+    
+    .UniversityInformation,
+    .FormInformation {
+        padding: 8px;
+    }
+    
+    .contactInformation {
+        font-size: 19px;
+        margin-bottom: 15px;
+    }
+    
+    .AddresTelephoneEmail {
+        font-size: 16px;
+        margin: 12px 0 3px;
+    }
+    
+    .UniversityInformation p {
+        font-size: 14px;
+    }
+    
+    .FormInformation input,
+    .FormInformation select,
+    .FormInformation textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .FormInformation button {
+        padding: 12px 30px;
+        font-size: 15px;
+    }
+    
+    .FormInformation button:hover {
+        transform: none;
+        box-shadow: none;
+    }
+    
+    .theLowerPart {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+    
+    .theLowerPart h2 {
+        font-size: 17px;
+        padding-bottom: 12px;
+    }
+    
+    .theLowerPart ul li a {
+        font-size: 13px;
+    }
+    
+    .theLowerPart ul li a:hover {
+        padding-left: 0;
+        color: #e3e0df;
+    }
+}
+/* Очень маленькие телефоны (480px - 400px) */
+@media (max-width: 480px) {
+    .main1 {
+        padding: 15px;
+    }
+    
+    .mainMain1 img {
+        width: 100px;
+        height: 80px;
+    }
+    
+    .mainMain1 pre {
+        font-size: 13px;
+        padding: 0 5px;
+    }
+    
+    .mainMain2 ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+    
+    .mainMain2 ul li {
+        width: 100%;
+        margin: 2px 0;
+    }
+    
+    .mainMain2 ul li:first-child,
+    .mainMain2 ul li:nth-child(2) {
+        padding: 10px;
+    }
+    
+    .main2 ul {
+        max-width: 280px;
+        gap: 8px;
+    }
+    
+    .main2 li {
+        padding: 10px 12px;
+    }
+    
+    .main2 img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .main2 a {
+        font-size: 13px;
+    }
+    
+    .main3 {
+        padding-bottom: 15px;
+    }
+    
+    .main3 h1 {
+        font-size: 22px;
+        padding: 25px 10px 8px;
+    }
+    
+    .main3 pre {
+        font-size: 13px;
+        padding: 0 10px;
+        margin-bottom: 15px;
+    }
+    
+    .btn1, .btn2 {
+        display: block;
+        width: 90%;
+        margin: 6px auto 10px;
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .main3 button {
+        margin-bottom: 25px;
+    }
+    
+    .container1,
+    .container3 {
+        padding: 8px;
+        gap: 15px;
+    }
+    
+    .text1 {
+        padding: 18px 12px 22px;
+    }
+    
+    .text1 img {
+        margin-bottom: 12px;
+    }
+    
+    .text1 h2 {
+        font-size: 15px;
+        padding: 0 5px;
+    }
+    
+    .text1 p {
+        font-size: 14px;
+    }
+    
+    .container2 .text2 h2 {
+        font-size: 20px;
+    }
+    
+    .container2 .text2 img {
+        max-width: 220px;
+    }
+    
+    .container2 .mainText1 p {
+        font-size: 15px;
+    }
+    
+    .mainText2 {
+        padding: 18px 12px 22px;
+    }
+    
+    .text3 img {
+        max-width: 180px;
+        height: 100px;
+    }
+    
+    .text3 h2 {
+        font-size: 16px;
+        margin: 12px 0;
+    }
+    
+    .mainText2 p {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+    
+    .mainText2 button {
+        width: 140px;
+        padding: 8px 0;
+        font-size: 12px;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 100px;
+        height: 100px;
+        font-size: 32px;
+    }
+    
+    .setion1_h1,
+    .setion2_h1,
+    .setion3_h1 {
+        font-size: 17px;
+    }
+    
+    .statisticClass1 p,
+    .statisticClass2 p,
+    .statisticClass3 p {
+        font-size: 14px;
+    }
+    
+    .InformationAndForm {
+        margin: 12px;
+        padding: 10px;
+    }
+    
+    .UniversityInformation,
+    .FormInformation {
+        padding: 8px;
+    }
+    
+    .contactInformation {
+        font-size: 19px;
+        margin-bottom: 15px;
+    }
+    
+    .AddresTelephoneEmail {
+        font-size: 16px;
+        margin: 12px 0 3px;
+    }
+    
+    .UniversityInformation p {
+        font-size: 14px;
+    }
+    
+    .FormInformation input,
+    .FormInformation select,
+    .FormInformation textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .FormInformation button {
+        padding: 12px 30px;
+        font-size: 15px;
+    }
+    
+    .theLowerPart {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+    
+    .theLowerPart h2 {
+        font-size: 17px;
+        padding-bottom: 12px;
+    }
+    
+    .theLowerPart ul li a {
+        font-size: 13px;
+    }
+}
+
+/* Экстремально маленькие (400px - 320px) */
+@media (max-width: 400px) {
+    .main2 ul {
+        max-width: 240px;
+    }
+    
+    .main2 li {
+        padding: 8px 10px;
+    }
+    
+    .main2 img {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .main2 a {
+        font-size: 12px;
+    }
+    
+    .main3 h1 {
+        font-size: 20px;
+    }
+    
+    .main3 pre {
+        font-size: 12px;
+    }
+    
+    .btn1, .btn2 {
+        font-size: 13px;
+        padding: 10px;
+    }
+    
+    .text1 h2 {
+        font-size: 14px;
+    }
+    
+    .container2 .text2 h2 {
+        font-size: 18px;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 90px;
+        height: 90px;
+        font-size: 28px;
+    }
+    
+    .setion1_h1,
+    .setion2_h1,
+    .setion3_h1 {
+        font-size: 16px;
+    }
+    
+    .theLowerPart h2 {
+        font-size: 16px;
+    }
+    
+    .theLowerPart ul li a {
+        font-size: 12px;
+    }
+}
+
+/* Минимальные экраны (320px и меньше) */
+@media (max-width: 320px) {
+    .mainMain1 img {
+        width: 80px;
+        height: 70px;
+    }
+    
+    .main2 ul {
+        max-width: 220px;
+    }
+    
+    .main2 li {
+        padding: 8px;
+    }
+    
+    .main2 a {
+        font-size: 11px;
+    }
+    
+    .main3 h1 {
+        font-size: 18px;
+    }
+    
+    .btn1, .btn2 {
+        font-size: 12px;
+        padding: 8px;
+    }
+    
+    .text1 h2 {
+        font-size: 13px;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 80px;
+        height: 80px;
+        font-size: 24px;
+    }
+}
+/* Маленькие телефоны (640px - 480px) */
+@media (max-width: 640px) and (min-width: 481px) {
+    /* Ссылки в одну колонку */
+    .main2 ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 0 20px;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .main2 li {
+        width: 100%;
+        max-width: 320px;
+        padding: 14px 20px;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .main2 img {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .main2 a {
+        font-size: 14px;
+    }
+    
+    .main3 h1 {
+        font-size: 26px;
+        padding: 35px 15px 10px;
+    }
+    
+    .main3 pre {
+        font-size: 15px;
+        padding: 0 15px;
+        margin-bottom: 20px;
+    }
+    
+    .btn1, .btn2 {
+        padding: 12px 18px;
+        font-size: 14px;
+        margin: 5px 5px 15px;
+    }
+    
+    .container1,
+    .container3 {
+        padding: 10px;
+        max-width: 500px;
+        margin: 0 auto 40px;
+    }
+    
+    .text1 {
+        padding: 20px 15px 25px;
+    }
+    
+    .text1 h2 {
+        font-size: 17px;
+    }
+    
+    .mainText2 button {
+        width: 160px;
+        padding: 10px 0;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 130px;
+        height: 130px;
+        font-size: 42px;
+    }
+    
+    .InformationAndForm {
+        margin: 20px;
+        padding: 15px;
+    }
+}
+
+/* Очень маленькие телефоны (480px и меньше) */
+@media (max-width: 480px) {
+    .main1 {
+        padding: 15px;
+    }
+    
+    .mainMain1 img {
+        width: 100px;
+        height: 80px;
+    }
+    
+    .mainMain1 pre {
+        font-size: 13px;
+        padding: 0 5px;
+    }
+    
+    .mainMain2 ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+    
+    .mainMain2 ul li {
+        width: 100%;
+        margin: 2px 0;
+    }
+    
+    .mainMain2 ul li:first-child,
+    .mainMain2 ul li:nth-child(2) {
+        padding: 10px;
+    }
+    
+    /* Ссылки в одну колонку */
+    .main2 ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0 15px;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    
+    .main2 li {
+        width: 100%;
+        padding: 12px 15px;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .main2 img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .main2 a {
+        font-size: 13px;
+    }
+    
+    /* Hover эффекты отключаем на маленьких экранах */
+    .main2 li:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.2);
+        background: white;
+    }
+    
+    .main2 li:hover img {
+        transform: none;
+    }
+    
+    .main2 li:hover a {
+        color: #1b2554;
+    }
+    
+    .main3 {
+        padding-bottom: 15px;
+    }
+    
+    .main3 h1 {
+        font-size: 22px;
+        padding: 25px 10px 8px;
+    }
+    
+    .main3 pre {
+        font-size: 13px;
+        padding: 0 10px;
+        margin-bottom: 15px;
+    }
+    
+    .btn1, .btn2 {
+        display: block;
+        width: 90%;
+        margin: 6px auto 10px;
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .btn1:hover,
+    .btn2:hover {
+        transform: none;
+    }
+    
+    .main3 button {
+        margin-bottom: 25px;
+    }
+    
+    /* Отключаем hover на карточках */
+    .container1 .text1:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.1);
+    }
+    
+    .container1 .text1:hover h2 {
+        color: #11196f;
+    }
+    
+    .container2 .mainText1:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.1);
+    }
+    
+    .container2 .mainText1:hover .text2 h2 {
+        color: #11196f;
+    }
+    
+    .container2 .mainText1:hover .text2 img {
+        transform: none;
+    }
+    
+    .container3 .mainText2:hover {
+        transform: none;
+        border-color: rgba(255, 102, 0, 0.1);
+    }
+    
+    .container3 .mainText2:hover .text3 h2 {
+        color: #11196f;
+    }
+    
+    .mainText2 button:hover {
+        transform: none;
+        background: #FF6600;
+    }
+    
+    .container1,
+    .container3 {
+        padding: 8px;
+        gap: 15px;
+        max-width: 400px;
+        margin: 0 auto 30px;
+    }
+    
+    .text1 {
+        padding: 18px 12px 22px;
+    }
+    
+    .text1 img {
+        margin-bottom: 12px;
+    }
+    
+    .text1 h2 {
+        font-size: 15px;
+        padding: 0 5px;
+    }
+    
+    .text1 p {
+        font-size: 14px;
+    }
+    
+    .container2 {
+        padding: 0 10px;
+    }
+    
+    .container2 .text2 h2 {
+        font-size: 20px;
+    }
+    
+    .container2 .text2 img {
+        max-width: 220px;
+    }
+    
+    .container2 .mainText1 p {
+        font-size: 15px;
+    }
+    
+    .mainText2 {
+        padding: 18px 12px 22px;
+    }
+    
+    .text3 img {
+        max-width: 180px;
+        height: 100px;
+    }
+    
+    .text3 h2 {
+        font-size: 16px;
+        margin: 12px 0;
+    }
+    
+    .mainText2 p {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+    
+    .mainText2 button {
+        width: 140px;
+        padding: 8px 0;
+        font-size: 12px;
+    }
+    
+    .statisticNumber1,
+    .statisticNumber2,
+    .statisticNumber3 {
+        width: 100px;
+        height: 100px;
+        font-size: 32px;
+    }
+    
+    .setion1_h1,
+    .setion2_h1,
+    .setion3_h1 {
+        font-size: 17px;
+    }
+    
+    .statisticClass1 p,
+    .statisticClass2 p,
+    .statisticClass3 p {
+        font-size: 14px;
+    }
+    
+    .InformationAndForm {
+        margin: 12px;
+        padding: 10px;
+    }
+    
+    .UniversityInformation,
+    .FormInformation {
+        padding: 8px;
+    }
+    
+    .contactInformation {
+        font-size: 19px;
+        margin-bottom: 15px;
+    }
+    
+    .AddresTelephoneEmail {
+        font-size: 16px;
+        margin: 12px 0 3px;
+    }
+    
+    .UniversityInformation p {
+        font-size: 14px;
+    }
+    
+    .FormInformation input,
+    .FormInformation select,
+    .FormInformation textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .FormInformation button {
+        padding: 12px 30px;
+        font-size: 15px;
+    }
+    
+    .FormInformation button:hover {
+        transform: none;
+        box-shadow: none;
+    }
+    
+    .theLowerPart {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+    
+    .theLowerPart h2 {
+        font-size: 17px;
+        padding-bottom: 12px;
+    }
+    
+    .theLowerPart ul li a {
+        font-size: 13px;
+    }
+    
+    .theLowerPart ul li a:hover {
+        padding-left: 0;
+        color: #e3e0df;
+    }
+}
